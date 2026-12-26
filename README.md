@@ -1,10 +1,10 @@
 # US Education Jobs
 
-Open education roles at US employers: 60 education roles at 15 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=education).** Last updated 2026-12-25.
+Open education roles at US employers: 59 education roles at 15 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=education).** Last updated 2026-12-26.
 
-All 60 are listed below. Browse the newest on [warmada.com/jobs/education](https://warmada.com/jobs/education?utm_source=github&utm_medium=list&utm_campaign=education).
+All 59 are listed below. Browse the newest on [warmada.com/jobs/education](https://warmada.com/jobs/education?utm_source=github&utm_medium=list&utm_campaign=education).
 
-**By city:** New York (2) · Chicago (1) · Houston (2) · Remote (1) · Elsewhere in the US (54)
+**By city:** New York (2) · Chicago (1) · Houston (2) · Remote (1) · Elsewhere in the US (53)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday, SuccessFactors, Recruitee, Gem, Breezy, Teamtailor and Rippling every day and keeps the postings that name a US location. A role is on this list when keywords in its title match education, so one can land on the wrong list. A posting that names several cities is listed under the first of them. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
@@ -36,7 +36,7 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | Ignite Reading | Tutor Educator February 2027 | United States | Dec 21 | [Apply](https://jobs.ashbyhq.com/ignite-reading/3c6110b5-6c75-400b-8a2a-c2c311d4e8c3) · [Find the hiring manager](https://warmada.com/job/ignite-reading-tutor-educator-february-2027-388249f5-76a1-495f-89d9-e352b3050fe3?utm_source=github&utm_medium=list&utm_campaign=education) |
 
-## Elsewhere in the US (54)
+## Elsewhere in the US (53)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -93,4 +93,3 @@ A bad listing? Email hello@warmada.com with the link.
 | [Carnegie Mellon University](https://warmada.com/companies/carnegie-mellon-university?utm_source=github&utm_medium=list&utm_campaign=education) | Assistant Early Childhood Educator (Full-Time) - Cyert Center for Early Education | Pittsburgh, PA | Dec 15 | [Apply](https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Assistant-Early-Childhood-Educator--Full-Time----Cyert-Center-for-Early-Education_2025473) · [Find the hiring manager](https://warmada.com/job/carnegie-mellon-university-assistant-early-childhood-educator-full-time-cyert-ce-8085a105-d428-46dc-8ea6-7ac31b1a08d9?utm_source=github&utm_medium=list&utm_campaign=education) |
 | [Carnegie Mellon University](https://warmada.com/companies/carnegie-mellon-university?utm_source=github&utm_medium=list&utm_campaign=education) | Early Childhood Aide (Part-Time) - Cyert Center for Early Education | Pittsburgh, PA | Dec 15 | [Apply](https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Early-Childhood-Aide---Cyert-Center-for-Early-Education_2025430) · [Find the hiring manager](https://warmada.com/job/carnegie-mellon-university-early-childhood-aide-part-time-cyert-center-for-early-ab6b72d6-e958-4235-aaae-8bdee4ba3f43?utm_source=github&utm_medium=list&utm_campaign=education) |
 | [Per Scholas](https://warmada.com/companies/per-scholas?utm_source=github&utm_medium=list&utm_campaign=education) | Technical Instructor, Low Voltage Telecom | United States | Dec 14 | [Apply](https://job-boards.greenhouse.io/perscholashires/jobs/4735298006) · [Find the hiring manager](https://warmada.com/job/per-scholas-technical-instructor-low-voltage-telecom-0cd7f2dc-f807-47f3-9e2c-b41b594ca2ed?utm_source=github&utm_medium=list&utm_campaign=education) |
-| [Carnegie Mellon University](https://warmada.com/companies/carnegie-mellon-university?utm_source=github&utm_medium=list&utm_campaign=education) | Part-Time Assistant Early Childhood Educator - Cyert Center for Early Education | Pittsburgh, PA | Dec 12 | [Apply](https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Assistant-Early-Childhood-Educator---Cyert-Center-for-Early-Education_2025411) · [Find the hiring manager](https://warmada.com/job/carnegie-mellon-university-part-time-assistant-early-childhood-educator-cyert-ce-68f93a4e-afba-4e39-adaf-6738dc70a539?utm_source=github&utm_medium=list&utm_campaign=education) |
