@@ -1,6 +1,6 @@
 # US Education Jobs
 
-Open education roles at US employers: 59 education roles at 15 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=education).** Last updated 2026-12-26.
+Open education roles at US employers: 59 education roles at 15 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=education).** Last updated 2026-12-27.
 
 All 59 are listed below. Browse the newest on [warmada.com/jobs/education](https://warmada.com/jobs/education?utm_source=github&utm_medium=list&utm_campaign=education).
 
