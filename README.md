@@ -1,19 +1,20 @@
 # US Education Jobs
 
-Open education roles at US employers: 79 education roles at 6 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=education).** Last updated 2027-01-01.
+Open education roles at US employers: 79 education roles at 6 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=education).** Last updated 2027-01-02.
 
 All 79 are listed below. Browse the newest on [warmada.com/jobs/education](https://warmada.com/jobs/education?utm_source=github&utm_medium=list&utm_campaign=education).
 
-**By city:** New York (2) · Chicago (3) · Remote (2) · Elsewhere in the US (72)
+**By city:** New York (3) · Chicago (3) · Remote (1) · Elsewhere in the US (72)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday, SuccessFactors, Recruitee, Gem, Breezy, Teamtailor and Rippling every day and keeps the postings that name a US location. A role is on this list when keywords in its title match education, so one can land on the wrong list. A posting that names several cities is listed under the first of them. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
 A bad listing? Email hello@warmada.com with the link.
 
-## New York (2)
+## New York (3)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [EliseAI](https://warmada.com/companies/eliseai?utm_source=github&utm_medium=list&utm_campaign=education) | Instructional Designer | New York, NY, United States | Jan 1 | [Apply](https://jobs.ashbyhq.com/EliseAI/d68dcdb8-cc7f-4cf7-8258-e2e09122130f) · [Find the hiring manager](https://warmada.com/job/eliseai-instructional-designer-f728bad3-cdd8-4886-8968-f16ec638edd8?utm_source=github&utm_medium=list&utm_campaign=education) |
 | [Guidepost Montessori](https://warmada.com/companies/guidepost-montessori?utm_source=github&utm_medium=list&utm_campaign=education) | Lead Toddler Teacher | Brooklyn, New York | Dec 30 | [Apply](https://job-boards.greenhouse.io/guidepostmontessori/jobs/8522696) · [Find the hiring manager](https://warmada.com/job/guidepost-montessori-lead-toddler-teacher-098b2208-e0aa-4cae-80ce-aa50abfae12f?utm_source=github&utm_medium=list&utm_campaign=education) |
 | [Guidepost Montessori](https://warmada.com/companies/guidepost-montessori?utm_source=github&utm_medium=list&utm_campaign=education) | Assistant Teacher | Brooklyn, New York, NY, USA | Dec 28 | [Apply](https://job-boards.greenhouse.io/guidepostmontessori/jobs/8517705) · [Find the hiring manager](https://warmada.com/job/guidepost-montessori-assistant-teacher-3532c7c2-9a49-472d-8b2e-416d29b201f0?utm_source=github&utm_medium=list&utm_campaign=education) |
 
@@ -25,12 +26,11 @@ A bad listing? Email hello@warmada.com with the link.
 | [Guidepost Montessori](https://warmada.com/companies/guidepost-montessori?utm_source=github&utm_medium=list&utm_campaign=education) | Substitute Teacher | Lincoln Park, Chicago | Dec 29 | [Apply](https://job-boards.greenhouse.io/guidepostmontessori/jobs/8518265) · [Find the hiring manager](https://warmada.com/job/guidepost-montessori-substitute-teacher-assistant-0802e150-6e15-461d-8c0b-53d965b6c22a?utm_source=github&utm_medium=list&utm_campaign=education) |
 | [Guidepost Montessori](https://warmada.com/companies/guidepost-montessori?utm_source=github&utm_medium=list&utm_campaign=education) | Assistant Teacher | Chicago, Illinois | Dec 29 | [Apply](https://job-boards.greenhouse.io/guidepostmontessori/jobs/8518262) · [Find the hiring manager](https://warmada.com/job/guidepost-montessori-assistant-teacher-f04661a1-14a1-452a-a696-a55447572366?utm_source=github&utm_medium=list&utm_campaign=education) |
 
-## Remote (2)
+## Remote (1)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | Ignite Reading | Tutor Educator February 2027 | United States | Dec 21 | [Apply](https://jobs.ashbyhq.com/ignite-reading/3c6110b5-6c75-400b-8a2a-c2c311d4e8c3) · [Find the hiring manager](https://warmada.com/job/ignite-reading-tutor-educator-february-2027-388249f5-76a1-495f-89d9-e352b3050fe3?utm_source=github&utm_medium=list&utm_campaign=education) |
-| [Tailscale](https://warmada.com/companies/tailscale?utm_source=github&utm_medium=list&utm_campaign=education) | Curriculum Developer | Remote (United States) | Dec 19 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4766096005) · [Find the hiring manager](https://warmada.com/job/tailscale-curriculum-developer-fbd13ffd-dea4-4626-ba83-6f9fa40886b4?utm_source=github&utm_medium=list&utm_campaign=education) |
 
 ## Elsewhere in the US (72)
 
